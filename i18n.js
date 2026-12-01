@@ -39,7 +39,7 @@ var I18N = {
     "p1.title": "Exhibition & Editorial Design",
     "p1.tags": "Culture · Editorial · Print",
     "p1.alt": "Outdoor cultural event poster campaign",
-    "p1.desc": "As part of my collaboration with Index, I provided remote design support from Madrid for the visual communication development of the exhibition dedicated to Debret at the Museu do Ipiranga in São Paulo, one of Brazil’s most important historical museums.This project represented a significant challenge due to both the scale of the exhibition and the diversity of artworks presented. My contribution included supporting the visual system across exhibition materials, as well as the design and layout of the official exhibition catalogue, produced in three languages: Portuguese, English, and French." <br>"Exhibition photography: Helio Nobre",
+    "p1.desc": "As part of my collaboration with Index, I provided remote design support from Madrid for the visual communication development of the exhibition dedicated to Debret at the Museu do Ipiranga in São Paulo, one of Brazil’s most important historical museums.This project represented a significant challenge due to both the scale of the exhibition and the diversity of artworks presented. My contribution included supporting the visual system across exhibition materials, as well as the design and layout of the official exhibition catalogue, produced in three languages: Portuguese, English, and French.",
     "p2.title": "Social Media & Strategy",
     "p2.tags": "Digital · Campaign · Content",
     "p2.alt": "Ecom brand digital design system and website",
