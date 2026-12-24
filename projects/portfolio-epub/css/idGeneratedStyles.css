@@ -1,302 +1,1566 @@
 @-webkit-keyframes _idGenKeyFrames-0 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
 } 
 @keyframes _idGenKeyFrames-0 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-1 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-1 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-2 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(-14.66deg) ; }
+8.6957% { -webkit-transform:rotate(-27.45deg) ; }
+13.0435% { -webkit-transform:rotate(-38.57deg) ; }
+17.3913% { -webkit-transform:rotate(-48.17deg) ; }
+21.7391% { -webkit-transform:rotate(-56.43deg) ; }
+26.087% { -webkit-transform:rotate(-63.55deg) ; }
+30.4348% { -webkit-transform:rotate(-69.69deg) ; }
+34.7826% { -webkit-transform:rotate(-75.03deg) ; }
+39.1304% { -webkit-transform:rotate(-79.75deg) ; }
+43.4783% { -webkit-transform:rotate(-84.03deg) ; }
+47.8261% { -webkit-transform:rotate(-88.04deg) ; }
+52.1739% { -webkit-transform:rotate(-91.96deg) ; }
+56.5217% { -webkit-transform:rotate(-95.96deg) ; }
+60.8696% { -webkit-transform:rotate(-100.24deg) ; }
+65.2174% { -webkit-transform:rotate(-104.96deg) ; }
+69.5652% { -webkit-transform:rotate(-110.3deg) ; }
+73.913% { -webkit-transform:rotate(-116.44deg) ; }
+78.2609% { -webkit-transform:rotate(-123.56deg) ; }
+82.6087% { -webkit-transform:rotate(-131.82deg) ; }
+86.9565% { -webkit-transform:rotate(-141.43deg) ; }
+91.3043% { -webkit-transform:rotate(-152.54deg) ; }
+95.6522% { -webkit-transform:rotate(-165.33deg) ; }
+100% { -webkit-transform:rotate(-180deg) ; }
 } 
 @keyframes _idGenKeyFrames-2 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(-14.66deg) ; }
+8.6957% { transform:rotate(-27.45deg) ; }
+13.0435% { transform:rotate(-38.57deg) ; }
+17.3913% { transform:rotate(-48.17deg) ; }
+21.7391% { transform:rotate(-56.43deg) ; }
+26.087% { transform:rotate(-63.55deg) ; }
+30.4348% { transform:rotate(-69.69deg) ; }
+34.7826% { transform:rotate(-75.03deg) ; }
+39.1304% { transform:rotate(-79.75deg) ; }
+43.4783% { transform:rotate(-84.03deg) ; }
+47.8261% { transform:rotate(-88.04deg) ; }
+52.1739% { transform:rotate(-91.96deg) ; }
+56.5217% { transform:rotate(-95.96deg) ; }
+60.8696% { transform:rotate(-100.24deg) ; }
+65.2174% { transform:rotate(-104.96deg) ; }
+69.5652% { transform:rotate(-110.3deg) ; }
+73.913% { transform:rotate(-116.44deg) ; }
+78.2609% { transform:rotate(-123.56deg) ; }
+82.6087% { transform:rotate(-131.82deg) ; }
+86.9565% { transform:rotate(-141.43deg) ; }
+91.3043% { transform:rotate(-152.54deg) ; }
+95.6522% { transform:rotate(-165.33deg) ; }
+100% { transform:rotate(-180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-3 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-3 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-4 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
 } 
 @keyframes _idGenKeyFrames-4 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-5 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(-14.66deg) ; }
+8.6957% { -webkit-transform:rotate(-27.45deg) ; }
+13.0435% { -webkit-transform:rotate(-38.57deg) ; }
+17.3913% { -webkit-transform:rotate(-48.17deg) ; }
+21.7391% { -webkit-transform:rotate(-56.43deg) ; }
+26.087% { -webkit-transform:rotate(-63.55deg) ; }
+30.4348% { -webkit-transform:rotate(-69.69deg) ; }
+34.7826% { -webkit-transform:rotate(-75.03deg) ; }
+39.1304% { -webkit-transform:rotate(-79.75deg) ; }
+43.4783% { -webkit-transform:rotate(-84.03deg) ; }
+47.8261% { -webkit-transform:rotate(-88.04deg) ; }
+52.1739% { -webkit-transform:rotate(-91.96deg) ; }
+56.5217% { -webkit-transform:rotate(-95.96deg) ; }
+60.8696% { -webkit-transform:rotate(-100.24deg) ; }
+65.2174% { -webkit-transform:rotate(-104.96deg) ; }
+69.5652% { -webkit-transform:rotate(-110.3deg) ; }
+73.913% { -webkit-transform:rotate(-116.44deg) ; }
+78.2609% { -webkit-transform:rotate(-123.56deg) ; }
+82.6087% { -webkit-transform:rotate(-131.82deg) ; }
+86.9565% { -webkit-transform:rotate(-141.43deg) ; }
+91.3043% { -webkit-transform:rotate(-152.54deg) ; }
+95.6522% { -webkit-transform:rotate(-165.33deg) ; }
+100% { -webkit-transform:rotate(-180deg) ; }
 } 
 @keyframes _idGenKeyFrames-5 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(-14.66deg) ; }
+8.6957% { transform:rotate(-27.45deg) ; }
+13.0435% { transform:rotate(-38.57deg) ; }
+17.3913% { transform:rotate(-48.17deg) ; }
+21.7391% { transform:rotate(-56.43deg) ; }
+26.087% { transform:rotate(-63.55deg) ; }
+30.4348% { transform:rotate(-69.69deg) ; }
+34.7826% { transform:rotate(-75.03deg) ; }
+39.1304% { transform:rotate(-79.75deg) ; }
+43.4783% { transform:rotate(-84.03deg) ; }
+47.8261% { transform:rotate(-88.04deg) ; }
+52.1739% { transform:rotate(-91.96deg) ; }
+56.5217% { transform:rotate(-95.96deg) ; }
+60.8696% { transform:rotate(-100.24deg) ; }
+65.2174% { transform:rotate(-104.96deg) ; }
+69.5652% { transform:rotate(-110.3deg) ; }
+73.913% { transform:rotate(-116.44deg) ; }
+78.2609% { transform:rotate(-123.56deg) ; }
+82.6087% { transform:rotate(-131.82deg) ; }
+86.9565% { transform:rotate(-141.43deg) ; }
+91.3043% { transform:rotate(-152.54deg) ; }
+95.6522% { transform:rotate(-165.33deg) ; }
+100% { transform:rotate(-180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-6 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-6 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-7 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
 } 
 @keyframes _idGenKeyFrames-7 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-8 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-8 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-9 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
 } 
 @keyframes _idGenKeyFrames-9 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-10 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
 } 
 @keyframes _idGenKeyFrames-10 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-11 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-11 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-12 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
 } 
 @keyframes _idGenKeyFrames-12 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-13 {
-0% { -webkit-transform:translate(307px,0px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { -webkit-transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { -webkit-transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { -webkit-transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { -webkit-transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { -webkit-transform:translate(1px,0px) ; opacity:0.261; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:0.304; }
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
 } 
 @keyframes _idGenKeyFrames-13 {
-0% { transform:translate(307px,0px) ; opacity:0; }
-14.2857% { transform:translate(193px,0px) ; opacity:0.043; }
-28.5714% { transform:translate(112px,0px) ; opacity:0.087; }
-42.8571% { transform:translate(57px,0px) ; opacity:0.13; }
-57.1429% { transform:translate(24px,0px) ; opacity:0.174; }
-71.4286% { transform:translate(7px,0px) ; opacity:0.217; }
-85.7143% { transform:translate(1px,0px) ; opacity:0.261; }
-100% { transform:translate(0px,0px) ; opacity:0.304; }
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
 } 
 @-webkit-keyframes _idGenKeyFrames-14 {
-0% { -webkit-transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { -webkit-transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { -webkit-transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { -webkit-transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { -webkit-transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { -webkit-transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { -webkit-transform:translate(0px,-1px) ; opacity:0.857; }
-100% { -webkit-transform:translate(0px,0px) ; opacity:1; }
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
 } 
 @keyframes _idGenKeyFrames-14 {
-0% { transform:translate(-1px,-233px) ; opacity:0; }
-14.2857% { transform:translate(-1px,-147px) ; opacity:0.143; }
-28.5714% { transform:translate(0px,-85px) ; opacity:0.286; }
-42.8571% { transform:translate(0px,-44px) ; opacity:0.429; }
-57.1429% { transform:translate(0px,-18px) ; opacity:0.571; }
-71.4286% { transform:translate(0px,-5px) ; opacity:0.714; }
-85.7143% { transform:translate(0px,-1px) ; opacity:0.857; }
-100% { transform:translate(0px,0px) ; opacity:1; }
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-15 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-15 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-16 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-16 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-17 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-17 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-18 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-18 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-19 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-19 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-20 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-20 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-21 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-21 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-22 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-22 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-23 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-23 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-24 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-24 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-25 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-25 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-26 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-26 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-27 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-27 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-28 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-28 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-29 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-29 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-30 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-30 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-31 {
+0% { -webkit-transform:translate(307px,0px) ; }
+14.2857% { -webkit-transform:translate(193px,0px) ; }
+28.5714% { -webkit-transform:translate(112px,0px) ; }
+42.8571% { -webkit-transform:translate(57px,0px) ; }
+57.1429% { -webkit-transform:translate(24px,0px) ; }
+71.4286% { -webkit-transform:translate(7px,0px) ; }
+85.7143% { -webkit-transform:translate(1px,0px) ; }
+100% { -webkit-transform:translate(0px,0px) ; }
+} 
+@keyframes _idGenKeyFrames-31 {
+0% { transform:translate(307px,0px) ; }
+14.2857% { transform:translate(193px,0px) ; }
+28.5714% { transform:translate(112px,0px) ; }
+42.8571% { transform:translate(57px,0px) ; }
+57.1429% { transform:translate(24px,0px) ; }
+71.4286% { transform:translate(7px,0px) ; }
+85.7143% { transform:translate(1px,0px) ; }
+100% { transform:translate(0px,0px) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-32 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-32 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-33 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(7.33deg) ; }
+8.6957% { -webkit-transform:rotate(13.73deg) ; }
+13.0435% { -webkit-transform:rotate(19.28deg) ; }
+17.3913% { -webkit-transform:rotate(24.08deg) ; }
+21.7391% { -webkit-transform:rotate(28.22deg) ; }
+26.087% { -webkit-transform:rotate(31.77deg) ; }
+30.4348% { -webkit-transform:rotate(34.85deg) ; }
+34.7826% { -webkit-transform:rotate(37.51deg) ; }
+39.1304% { -webkit-transform:rotate(39.87deg) ; }
+43.4783% { -webkit-transform:rotate(42.01deg) ; }
+47.8261% { -webkit-transform:rotate(44.02deg) ; }
+52.1739% { -webkit-transform:rotate(45.98deg) ; }
+56.5217% { -webkit-transform:rotate(47.98deg) ; }
+60.8696% { -webkit-transform:rotate(50.12deg) ; }
+65.2174% { -webkit-transform:rotate(52.48deg) ; }
+69.5652% { -webkit-transform:rotate(55.15deg) ; }
+73.913% { -webkit-transform:rotate(58.22deg) ; }
+78.2609% { -webkit-transform:rotate(61.78deg) ; }
+82.6087% { -webkit-transform:rotate(65.91deg) ; }
+86.9565% { -webkit-transform:rotate(70.71deg) ; }
+91.3043% { -webkit-transform:rotate(76.27deg) ; }
+95.6522% { -webkit-transform:rotate(82.67deg) ; }
+100% { -webkit-transform:rotate(90deg) ; }
+} 
+@keyframes _idGenKeyFrames-33 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(7.33deg) ; }
+8.6957% { transform:rotate(13.73deg) ; }
+13.0435% { transform:rotate(19.28deg) ; }
+17.3913% { transform:rotate(24.08deg) ; }
+21.7391% { transform:rotate(28.22deg) ; }
+26.087% { transform:rotate(31.77deg) ; }
+30.4348% { transform:rotate(34.85deg) ; }
+34.7826% { transform:rotate(37.51deg) ; }
+39.1304% { transform:rotate(39.87deg) ; }
+43.4783% { transform:rotate(42.01deg) ; }
+47.8261% { transform:rotate(44.02deg) ; }
+52.1739% { transform:rotate(45.98deg) ; }
+56.5217% { transform:rotate(47.98deg) ; }
+60.8696% { transform:rotate(50.12deg) ; }
+65.2174% { transform:rotate(52.48deg) ; }
+69.5652% { transform:rotate(55.15deg) ; }
+73.913% { transform:rotate(58.22deg) ; }
+78.2609% { transform:rotate(61.78deg) ; }
+82.6087% { transform:rotate(65.91deg) ; }
+86.9565% { transform:rotate(70.71deg) ; }
+91.3043% { transform:rotate(76.27deg) ; }
+95.6522% { transform:rotate(82.67deg) ; }
+100% { transform:rotate(90deg) ; }
+} 
+@-webkit-keyframes _idGenKeyFrames-34 {
+0% { -webkit-transform:rotate(0deg) ; }
+4.3478% { -webkit-transform:rotate(14.66deg) ; }
+8.6957% { -webkit-transform:rotate(27.45deg) ; }
+13.0435% { -webkit-transform:rotate(38.57deg) ; }
+17.3913% { -webkit-transform:rotate(48.17deg) ; }
+21.7391% { -webkit-transform:rotate(56.43deg) ; }
+26.087% { -webkit-transform:rotate(63.55deg) ; }
+30.4348% { -webkit-transform:rotate(69.69deg) ; }
+34.7826% { -webkit-transform:rotate(75.03deg) ; }
+39.1304% { -webkit-transform:rotate(79.75deg) ; }
+43.4783% { -webkit-transform:rotate(84.03deg) ; }
+47.8261% { -webkit-transform:rotate(88.04deg) ; }
+52.1739% { -webkit-transform:rotate(91.96deg) ; }
+56.5217% { -webkit-transform:rotate(95.96deg) ; }
+60.8696% { -webkit-transform:rotate(100.24deg) ; }
+65.2174% { -webkit-transform:rotate(104.96deg) ; }
+69.5652% { -webkit-transform:rotate(110.3deg) ; }
+73.913% { -webkit-transform:rotate(116.44deg) ; }
+78.2609% { -webkit-transform:rotate(123.56deg) ; }
+82.6087% { -webkit-transform:rotate(131.82deg) ; }
+86.9565% { -webkit-transform:rotate(141.43deg) ; }
+91.3043% { -webkit-transform:rotate(152.54deg) ; }
+95.6522% { -webkit-transform:rotate(165.33deg) ; }
+100% { -webkit-transform:rotate(180deg) ; }
+} 
+@keyframes _idGenKeyFrames-34 {
+0% { transform:rotate(0deg) ; }
+4.3478% { transform:rotate(14.66deg) ; }
+8.6957% { transform:rotate(27.45deg) ; }
+13.0435% { transform:rotate(38.57deg) ; }
+17.3913% { transform:rotate(48.17deg) ; }
+21.7391% { transform:rotate(56.43deg) ; }
+26.087% { transform:rotate(63.55deg) ; }
+30.4348% { transform:rotate(69.69deg) ; }
+34.7826% { transform:rotate(75.03deg) ; }
+39.1304% { transform:rotate(79.75deg) ; }
+43.4783% { transform:rotate(84.03deg) ; }
+47.8261% { transform:rotate(88.04deg) ; }
+52.1739% { transform:rotate(91.96deg) ; }
+56.5217% { transform:rotate(95.96deg) ; }
+60.8696% { transform:rotate(100.24deg) ; }
+65.2174% { transform:rotate(104.96deg) ; }
+69.5652% { transform:rotate(110.3deg) ; }
+73.913% { transform:rotate(116.44deg) ; }
+78.2609% { transform:rotate(123.56deg) ; }
+82.6087% { transform:rotate(131.82deg) ; }
+86.9565% { transform:rotate(141.43deg) ; }
+91.3043% { transform:rotate(152.54deg) ; }
+95.6522% { transform:rotate(165.33deg) ; }
+100% { transform:rotate(180deg) ; }
 } 
 @font-face {
 	font-family:"Fira Sans";
@@ -309,6 +1573,24 @@
 	font-style:normal;
 	font-weight:800;
 	src : url("../font/FiraSans-ExtraBold.ttf");
+}
+@font-face {
+	font-family:"Fira Sans";
+	font-style:italic;
+	font-weight:normal;
+	src : url("../font/FiraSans-Italic.ttf");
+}
+@font-face {
+	font-family:"Fira Sans";
+	font-style:oblique;
+	font-weight:normal;
+	src : url("../font/FiraSans-Italic.ttf");
+}
+@font-face {
+	font-family:"Fira Sans Light";
+	font-style:normal;
+	font-weight:300;
+	src : url("../font/FiraSans-Light.ttf");
 }
 @font-face {
 	font-family:"Fira Sans Medium";
@@ -345,36 +1627,33 @@ div.Quadro-de-gr-fico-b-sico {
 	border-width:1px;
 	border-style:solid;
 }
-div.Quadro-de-texto-b-sico {
-	border-style:solid;
-}
 p.ParaOverride-1 {
 	line-height:1;
 	white-space:nowrap;
 }
 span.CharOverride-1 {
 	color:#000000;
+	font-family:"Fira Sans", sans-serif;
+	font-size:620px;
+	font-style:italic;
+	font-weight:normal;
+}
+span.CharOverride-2 {
+	color:#000000;
 	font-family:"Fira Sans Medium", sans-serif;
-	font-size:500px;
+	font-size:620px;
 	font-style:normal;
 	font-weight:500;
 }
-span.CharOverride-2 {
-	color:#78d6ff;
-	font-family:"Fira Sans ExtraBold", sans-serif;
-	font-size:1900px;
-	font-style:normal;
-	font-weight:800;
-}
 span.CharOverride-3 {
-	color:#000000;
-	font-family:"Fira Sans SemiBold", sans-serif;
-	font-size:200px;
+	color:#3300ff;
+	font-family:"Fira Sans Medium", sans-serif;
+	font-size:1200px;
 	font-style:normal;
-	font-weight:600;
+	font-weight:500;
 }
 span.CharOverride-4 {
-	color:#000000;
+	color:#c3ced6;
 	font-family:"Fira Sans ExtraBold", sans-serif;
 	font-size:400px;
 	font-style:normal;
@@ -382,31 +1661,31 @@ span.CharOverride-4 {
 }
 span.CharOverride-5 {
 	color:#000000;
+	font-family:"Fira Sans", sans-serif;
+	font-size:380px;
+	font-style:italic;
+	font-weight:normal;
+}
+span.CharOverride-6 {
+	color:#000000;
+	font-family:"Fira Sans", sans-serif;
+	font-size:480px;
+	font-style:italic;
+	font-weight:normal;
+}
+span.CharOverride-7 {
+	color:#000000;
 	font-family:"Fira Sans SemiBold", sans-serif;
-	font-size:300px;
+	font-size:200px;
 	font-style:normal;
 	font-weight:600;
 }
-span.CharOverride-6 {
-	color:#78d6ff;
+span.CharOverride-8 {
+	color:#ffffff;
 	font-family:"Fira Sans SemiBold", sans-serif;
 	font-size:400px;
 	font-style:normal;
 	font-weight:600;
-}
-span.CharOverride-7 {
-	color:#000000;
-	font-family:"Fira Sans", sans-serif;
-	font-size:200px;
-	font-style:normal;
-	font-weight:normal;
-}
-span.CharOverride-8 {
-	color:#ffffff;
-	font-family:"Fira Sans", sans-serif;
-	font-size:320px;
-	font-style:normal;
-	font-weight:bold;
 }
 span.CharOverride-9 {
 	color:#ffffff;
@@ -416,11 +1695,11 @@ span.CharOverride-9 {
 	font-weight:normal;
 }
 span.CharOverride-10 {
-	color:#78d6ff;
-	font-family:"Fira Sans ExtraBold", sans-serif;
+	color:#c3ced6;
+	font-family:"Fira Sans Light", sans-serif;
 	font-size:2400px;
 	font-style:normal;
-	font-weight:800;
+	font-weight:300;
 }
 span.CharOverride-11 {
 	color:#000000;
@@ -434,7 +1713,7 @@ span.CharOverride-12 {
 	font-family:"Fira Sans", sans-serif;
 	font-size:200px;
 	font-style:normal;
-	font-weight:bold;
+	font-weight:normal;
 }
 span.CharOverride-13 {
 	color:#ffffff;
@@ -444,23 +1723,136 @@ span.CharOverride-13 {
 	font-weight:normal;
 }
 span.CharOverride-14 {
-	color:#78d6ff;
+	color:#c3ced6;
 	font-family:"Wingdings 2", sans-serif;
 	font-size:900px;
 	font-style:normal;
 	font-weight:normal;
 }
 span.CharOverride-15 {
-	color:#78d6ff;
-	font-family:"Fira Sans ExtraBold", sans-serif;
+	color:#c3ced6;
+	font-family:"Fira Sans", sans-serif;
 	font-size:1500px;
-	font-style:normal;
-	font-weight:800;
+	font-style:italic;
+	font-weight:normal;
 }
-#_idContainer000, #_idContainer969 {
+#_idContainer000 {
+	-webkit-perspective:1px;
 	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:120.85px;
+	height:117.24px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:316.16px;
+}
+#_idContainer001 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:96.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:316.16px;
+}
+#_idContainer002 {
+	-webkit-transform:translate(-0.001px,83.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:94.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(-0.001px,83.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:316.16px;
+}
+#_idContainer003 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:42.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer004 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	background-image:url(../image/4.png);
+	background-repeat:no-repeat;
+	background-size:cover;
+	height:42.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer005 {
+	-webkit-transform:translate(133.599px,180.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:40.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(133.599px,180.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer006 {
+	height:60px;
+	left:4px;
+	position:absolute;
+	top:0px;
+	width:60px;
+}
+#_idContainer007 {
+	height:60px;
+	left:88px;
+	position:absolute;
+	top:0px;
+	width:60px;
+}
+#_idContainer008 {
+	height:60px;
+	left:172px;
+	position:absolute;
+	top:0px;
+	width:60px;
+}
+#_idContainer009 {
+	height:60px;
+	left:256px;
+	position:absolute;
+	top:0px;
+	width:60px;
+}
+#_idContainer010 {
+	-webkit-transform:translate(479.920px,290.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:220.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(479.920px,290.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:320.16px;
+}
+#_idContainer011, #_idContainer150, #_idContainer261, #_idContainer372, #_idContainer483, #_idContainer594, #_idContainer685, #_idContainer796, #_idContainer907, #_idContainer1007 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:113.24px;
 	left:0px;
 	position:absolute;
 	top:0px;
@@ -468,21 +1860,22 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:283.84px;
 }
-#_idContainer001, #_idContainer970 {
-	-webkit-transform:translate(0.000px,-26.711px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer012, #_idContainer151, #_idContainer262, #_idContainer373, #_idContainer484, #_idContainer595, #_idContainer686, #_idContainer797, #_idContainer908, #_idContainer1008 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:171.43px;
+	height:92.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(0.000px,-26.711px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:283.84px;
 }
-#_idContainer002, #_idContainer130, #_idContainer244, #_idContainer373, #_idContainer470, #_idContainer567, #_idContainer664, #_idContainer761, #_idContainer858, #_idContainer971 {
+#_idContainer013, #_idContainer152, #_idContainer263, #_idContainer374, #_idContainer485, #_idContainer596, #_idContainer687, #_idContainer798, #_idContainer909, #_idContainer1009 {
 	-webkit-transform:translate(84.639px,36.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:110.00px;
+	height:90.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
@@ -490,21 +1883,33 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:283.84px;
 }
-#_idContainer003, #_idContainer013, #_idContainer023, #_idContainer033, #_idContainer043, #_idContainer053, #_idContainer063, #_idContainer073, #_idContainer083, #_idContainer131, #_idContainer141, #_idContainer151, #_idContainer161, #_idContainer171, #_idContainer181, #_idContainer191, #_idContainer201, #_idContainer211, #_idContainer245, #_idContainer255, #_idContainer265, #_idContainer275, #_idContainer285, #_idContainer295, #_idContainer305, #_idContainer315, #_idContainer325, #_idContainer374, #_idContainer384, #_idContainer394, #_idContainer404, #_idContainer414, #_idContainer424, #_idContainer434, #_idContainer444, #_idContainer454, #_idContainer471, #_idContainer481, #_idContainer491, #_idContainer501, #_idContainer511, #_idContainer521, #_idContainer531, #_idContainer541, #_idContainer551, #_idContainer568, #_idContainer578, #_idContainer588, #_idContainer598, #_idContainer608, #_idContainer618, #_idContainer628, #_idContainer638, #_idContainer648, #_idContainer665, #_idContainer675, #_idContainer685, #_idContainer695, #_idContainer705, #_idContainer715, #_idContainer725, #_idContainer735, #_idContainer745, #_idContainer762, #_idContainer772, #_idContainer782, #_idContainer792, #_idContainer802, #_idContainer812, #_idContainer822, #_idContainer832, #_idContainer842, #_idContainer859, #_idContainer869, #_idContainer879, #_idContainer889, #_idContainer899, #_idContainer909, #_idContainer919, #_idContainer929, #_idContainer939, #_idContainer972, #_idContainer982, #_idContainer992, #_idContainer1002, #_idContainer1012, #_idContainer1022, #_idContainer1032, #_idContainer1042, #_idContainer1052 {
+#_idContainer014, #_idContainer153, #_idContainer264, #_idContainer375, #_idContainer486, #_idContainer597, #_idContainer688, #_idContainer799, #_idContainer910, #_idContainer1010 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(104.960px,155.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:42.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(104.960px,155.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer015, #_idContainer019, #_idContainer154, #_idContainer158, #_idContainer265, #_idContainer269, #_idContainer376, #_idContainer380, #_idContainer487, #_idContainer491, #_idContainer598, #_idContainer602, #_idContainer689, #_idContainer693, #_idContainer800, #_idContainer804, #_idContainer911, #_idContainer915, #_idContainer1011, #_idContainer1015 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:10.00px;
+	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
 	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
-	width:14.36px;
+	width:7.36px;
 }
-#_idContainer004, #_idContainer014, #_idContainer024, #_idContainer034, #_idContainer044, #_idContainer054, #_idContainer064, #_idContainer074, #_idContainer084, #_idContainer132, #_idContainer142, #_idContainer152, #_idContainer162, #_idContainer172, #_idContainer182, #_idContainer192, #_idContainer202, #_idContainer212, #_idContainer246, #_idContainer256, #_idContainer266, #_idContainer276, #_idContainer286, #_idContainer296, #_idContainer306, #_idContainer316, #_idContainer326, #_idContainer375, #_idContainer385, #_idContainer395, #_idContainer405, #_idContainer415, #_idContainer425, #_idContainer435, #_idContainer445, #_idContainer455, #_idContainer472, #_idContainer482, #_idContainer492, #_idContainer502, #_idContainer512, #_idContainer522, #_idContainer532, #_idContainer542, #_idContainer552, #_idContainer569, #_idContainer579, #_idContainer589, #_idContainer599, #_idContainer609, #_idContainer619, #_idContainer629, #_idContainer639, #_idContainer649, #_idContainer666, #_idContainer676, #_idContainer686, #_idContainer696, #_idContainer706, #_idContainer716, #_idContainer726, #_idContainer736, #_idContainer746, #_idContainer763, #_idContainer773, #_idContainer783, #_idContainer793, #_idContainer803, #_idContainer813, #_idContainer823, #_idContainer833, #_idContainer843, #_idContainer860, #_idContainer870, #_idContainer880, #_idContainer890, #_idContainer900, #_idContainer910, #_idContainer920, #_idContainer930, #_idContainer940, #_idContainer973, #_idContainer983, #_idContainer993, #_idContainer1003, #_idContainer1013, #_idContainer1023, #_idContainer1033, #_idContainer1043, #_idContainer1053 {
+#_idContainer016, #_idContainer018, #_idContainer020, #_idContainer022, #_idContainer024, #_idContainer027, #_idContainer033, #_idContainer036, #_idContainer042, #_idContainer045, #_idContainer051, #_idContainer054, #_idContainer060, #_idContainer063, #_idContainer069, #_idContainer072, #_idContainer078, #_idContainer081, #_idContainer087, #_idContainer090, #_idContainer155, #_idContainer157, #_idContainer159, #_idContainer161, #_idContainer163, #_idContainer166, #_idContainer172, #_idContainer175, #_idContainer181, #_idContainer184, #_idContainer190, #_idContainer193, #_idContainer199, #_idContainer202, #_idContainer208, #_idContainer211, #_idContainer217, #_idContainer220, #_idContainer226, #_idContainer229, #_idContainer266, #_idContainer268, #_idContainer270, #_idContainer272, #_idContainer274, #_idContainer277, #_idContainer283, #_idContainer286, #_idContainer292, #_idContainer295, #_idContainer301, #_idContainer304, #_idContainer310, #_idContainer313, #_idContainer319, #_idContainer322, #_idContainer328, #_idContainer331, #_idContainer337, #_idContainer340, #_idContainer377, #_idContainer379, #_idContainer381, #_idContainer383, #_idContainer385, #_idContainer388, #_idContainer394, #_idContainer397, #_idContainer403, #_idContainer406, #_idContainer412, #_idContainer415, #_idContainer421, #_idContainer424, #_idContainer430, #_idContainer433, #_idContainer439, #_idContainer442, #_idContainer448, #_idContainer451, #_idContainer488, #_idContainer490, #_idContainer492, #_idContainer494, #_idContainer496, #_idContainer499, #_idContainer505, #_idContainer508, #_idContainer514, #_idContainer517, #_idContainer523, #_idContainer526, #_idContainer532, #_idContainer535, #_idContainer541, #_idContainer544, #_idContainer550, #_idContainer553, #_idContainer559, #_idContainer562, #_idContainer599, #_idContainer601, #_idContainer603, #_idContainer605, #_idContainer607, #_idContainer610, #_idContainer616, #_idContainer619, #_idContainer625, #_idContainer628, #_idContainer634, #_idContainer637, #_idContainer643, #_idContainer646, #_idContainer652, #_idContainer655, #_idContainer661, #_idContainer664, #_idContainer670, #_idContainer673, #_idContainer690, #_idContainer692, #_idContainer694, #_idContainer696, #_idContainer698, #_idContainer701, #_idContainer707, #_idContainer710, #_idContainer716, #_idContainer719, #_idContainer725, #_idContainer728, #_idContainer734, #_idContainer737, #_idContainer743, #_idContainer746, #_idContainer752, #_idContainer755, #_idContainer761, #_idContainer764, #_idContainer801, #_idContainer803, #_idContainer805, #_idContainer807, #_idContainer809, #_idContainer812, #_idContainer818, #_idContainer821, #_idContainer827, #_idContainer830, #_idContainer836, #_idContainer839, #_idContainer845, #_idContainer848, #_idContainer854, #_idContainer857, #_idContainer863, #_idContainer866, #_idContainer872, #_idContainer875, #_idContainer912, #_idContainer914, #_idContainer916, #_idContainer918, #_idContainer920, #_idContainer923, #_idContainer929, #_idContainer932, #_idContainer938, #_idContainer941, #_idContainer947, #_idContainer950, #_idContainer956, #_idContainer959, #_idContainer965, #_idContainer968, #_idContainer974, #_idContainer977, #_idContainer983, #_idContainer986, #_idContainer1012, #_idContainer1014, #_idContainer1016, #_idContainer1018, #_idContainer1020, #_idContainer1023, #_idContainer1029, #_idContainer1032, #_idContainer1038, #_idContainer1041, #_idContainer1047, #_idContainer1050, #_idContainer1056, #_idContainer1059, #_idContainer1065, #_idContainer1068, #_idContainer1074, #_idContainer1077, #_idContainer1083, #_idContainer1086 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:10.00px;
+	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
@@ -512,29 +1917,31 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer005, #_idContainer015, #_idContainer025, #_idContainer035, #_idContainer045, #_idContainer055, #_idContainer065, #_idContainer075, #_idContainer085, #_idContainer974, #_idContainer984, #_idContainer994, #_idContainer1004, #_idContainer1014, #_idContainer1024, #_idContainer1034, #_idContainer1044, #_idContainer1054 {
-	-webkit-transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer017, #_idContainer021, #_idContainer156, #_idContainer160, #_idContainer267, #_idContainer271, #_idContainer378, #_idContainer382, #_idContainer489, #_idContainer493, #_idContainer600, #_idContainer604, #_idContainer691, #_idContainer695, #_idContainer802, #_idContainer806, #_idContainer913, #_idContainer917, #_idContainer1013, #_idContainer1017 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-4.889px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:17.24px;
+	height:36.80px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(0.000px,-4.889px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer006, #_idContainer007, #_idContainer008, #_idContainer016, #_idContainer017, #_idContainer018, #_idContainer026, #_idContainer027, #_idContainer028, #_idContainer036, #_idContainer037, #_idContainer038, #_idContainer046, #_idContainer047, #_idContainer048, #_idContainer056, #_idContainer057, #_idContainer058, #_idContainer066, #_idContainer067, #_idContainer068, #_idContainer076, #_idContainer077, #_idContainer078, #_idContainer086, #_idContainer087, #_idContainer088, #_idContainer134, #_idContainer135, #_idContainer136, #_idContainer144, #_idContainer145, #_idContainer146, #_idContainer154, #_idContainer155, #_idContainer156, #_idContainer164, #_idContainer165, #_idContainer166, #_idContainer174, #_idContainer175, #_idContainer176, #_idContainer184, #_idContainer185, #_idContainer186, #_idContainer194, #_idContainer195, #_idContainer196, #_idContainer204, #_idContainer205, #_idContainer206, #_idContainer214, #_idContainer215, #_idContainer216, #_idContainer248, #_idContainer249, #_idContainer250, #_idContainer258, #_idContainer259, #_idContainer260, #_idContainer268, #_idContainer269, #_idContainer270, #_idContainer278, #_idContainer279, #_idContainer280, #_idContainer288, #_idContainer289, #_idContainer290, #_idContainer298, #_idContainer299, #_idContainer300, #_idContainer308, #_idContainer309, #_idContainer310, #_idContainer318, #_idContainer319, #_idContainer320, #_idContainer328, #_idContainer329, #_idContainer330, #_idContainer377, #_idContainer378, #_idContainer379, #_idContainer387, #_idContainer388, #_idContainer389, #_idContainer397, #_idContainer398, #_idContainer399, #_idContainer407, #_idContainer408, #_idContainer409, #_idContainer417, #_idContainer418, #_idContainer419, #_idContainer427, #_idContainer428, #_idContainer429, #_idContainer437, #_idContainer438, #_idContainer439, #_idContainer447, #_idContainer448, #_idContainer449, #_idContainer457, #_idContainer458, #_idContainer459, #_idContainer474, #_idContainer475, #_idContainer476, #_idContainer484, #_idContainer485, #_idContainer486, #_idContainer494, #_idContainer495, #_idContainer496, #_idContainer504, #_idContainer505, #_idContainer506, #_idContainer514, #_idContainer515, #_idContainer516, #_idContainer524, #_idContainer525, #_idContainer526, #_idContainer534, #_idContainer535, #_idContainer536, #_idContainer544, #_idContainer545, #_idContainer546, #_idContainer554, #_idContainer555, #_idContainer556, #_idContainer571, #_idContainer572, #_idContainer573, #_idContainer581, #_idContainer582, #_idContainer583, #_idContainer591, #_idContainer592, #_idContainer593, #_idContainer601, #_idContainer602, #_idContainer603, #_idContainer611, #_idContainer612, #_idContainer613, #_idContainer621, #_idContainer622, #_idContainer623, #_idContainer631, #_idContainer632, #_idContainer633, #_idContainer641, #_idContainer642, #_idContainer643, #_idContainer651, #_idContainer652, #_idContainer653, #_idContainer668, #_idContainer669, #_idContainer670, #_idContainer678, #_idContainer679, #_idContainer680, #_idContainer688, #_idContainer689, #_idContainer690, #_idContainer698, #_idContainer699, #_idContainer700, #_idContainer708, #_idContainer709, #_idContainer710, #_idContainer718, #_idContainer719, #_idContainer720, #_idContainer728, #_idContainer729, #_idContainer730, #_idContainer738, #_idContainer739, #_idContainer740, #_idContainer748, #_idContainer749, #_idContainer750, #_idContainer765, #_idContainer766, #_idContainer767, #_idContainer775, #_idContainer776, #_idContainer777, #_idContainer785, #_idContainer786, #_idContainer787, #_idContainer795, #_idContainer796, #_idContainer797, #_idContainer805, #_idContainer806, #_idContainer807, #_idContainer815, #_idContainer816, #_idContainer817, #_idContainer825, #_idContainer826, #_idContainer827, #_idContainer835, #_idContainer836, #_idContainer837, #_idContainer845, #_idContainer846, #_idContainer847, #_idContainer862, #_idContainer863, #_idContainer864, #_idContainer872, #_idContainer873, #_idContainer874, #_idContainer882, #_idContainer883, #_idContainer884, #_idContainer892, #_idContainer893, #_idContainer894, #_idContainer902, #_idContainer903, #_idContainer904, #_idContainer912, #_idContainer913, #_idContainer914, #_idContainer922, #_idContainer923, #_idContainer924, #_idContainer932, #_idContainer933, #_idContainer934, #_idContainer942, #_idContainer943, #_idContainer944, #_idContainer975, #_idContainer976, #_idContainer977, #_idContainer985, #_idContainer986, #_idContainer987, #_idContainer995, #_idContainer996, #_idContainer997, #_idContainer1005, #_idContainer1006, #_idContainer1007, #_idContainer1015, #_idContainer1016, #_idContainer1017, #_idContainer1025, #_idContainer1026, #_idContainer1027, #_idContainer1035, #_idContainer1036, #_idContainer1037, #_idContainer1045, #_idContainer1046, #_idContainer1047, #_idContainer1055, #_idContainer1056, #_idContainer1057 {
-	-webkit-transform:translate(0.000px,10.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer023, #_idContainer162, #_idContainer273, #_idContainer384, #_idContainer495, #_idContainer606, #_idContainer697, #_idContainer808, #_idContainer919, #_idContainer1019 {
+	-webkit-transform:translate(84.639px,706.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:10.00px;
+	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(0.000px,10.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.639px,706.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer009, #_idContainer019, #_idContainer029, #_idContainer039, #_idContainer049, #_idContainer059, #_idContainer069, #_idContainer079, #_idContainer978, #_idContainer988, #_idContainer998, #_idContainer1008, #_idContainer1018, #_idContainer1028, #_idContainer1038, #_idContainer1048 {
+#_idContainer025, #_idContainer034, #_idContainer043, #_idContainer052, #_idContainer061, #_idContainer070, #_idContainer079, #_idContainer088, #_idContainer164, #_idContainer173, #_idContainer182, #_idContainer191, #_idContainer200, #_idContainer209, #_idContainer218, #_idContainer227, #_idContainer275, #_idContainer284, #_idContainer293, #_idContainer302, #_idContainer311, #_idContainer320, #_idContainer329, #_idContainer338, #_idContainer386, #_idContainer395, #_idContainer404, #_idContainer413, #_idContainer422, #_idContainer431, #_idContainer440, #_idContainer449, #_idContainer497, #_idContainer506, #_idContainer515, #_idContainer524, #_idContainer533, #_idContainer542, #_idContainer551, #_idContainer560, #_idContainer608, #_idContainer617, #_idContainer626, #_idContainer635, #_idContainer644, #_idContainer653, #_idContainer662, #_idContainer671, #_idContainer699, #_idContainer708, #_idContainer717, #_idContainer726, #_idContainer735, #_idContainer744, #_idContainer753, #_idContainer762, #_idContainer810, #_idContainer819, #_idContainer828, #_idContainer837, #_idContainer846, #_idContainer855, #_idContainer864, #_idContainer873, #_idContainer921, #_idContainer930, #_idContainer939, #_idContainer948, #_idContainer957, #_idContainer966, #_idContainer975, #_idContainer984, #_idContainer1021, #_idContainer1030, #_idContainer1039, #_idContainer1048, #_idContainer1057, #_idContainer1066, #_idContainer1075, #_idContainer1084 {
+	-webkit-perspective:1px;
 	-webkit-transform:translate(0.000px,6.649px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:17.24px;
@@ -545,21 +1952,21 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer010, #_idContainer020, #_idContainer030, #_idContainer040, #_idContainer050, #_idContainer060, #_idContainer070, #_idContainer080, #_idContainer979, #_idContainer989, #_idContainer999, #_idContainer1009, #_idContainer1019, #_idContainer1029, #_idContainer1039, #_idContainer1049 {
-	-webkit-transform:translate(145.920px,-6.661px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer026, #_idContainer035, #_idContainer044, #_idContainer053, #_idContainer062, #_idContainer071, #_idContainer080, #_idContainer089, #_idContainer165, #_idContainer174, #_idContainer183, #_idContainer192, #_idContainer201, #_idContainer210, #_idContainer219, #_idContainer228, #_idContainer276, #_idContainer285, #_idContainer294, #_idContainer303, #_idContainer312, #_idContainer321, #_idContainer330, #_idContainer339, #_idContainer387, #_idContainer396, #_idContainer405, #_idContainer414, #_idContainer423, #_idContainer432, #_idContainer441, #_idContainer450, #_idContainer498, #_idContainer507, #_idContainer516, #_idContainer525, #_idContainer534, #_idContainer543, #_idContainer552, #_idContainer561, #_idContainer609, #_idContainer618, #_idContainer627, #_idContainer636, #_idContainer645, #_idContainer654, #_idContainer663, #_idContainer672, #_idContainer700, #_idContainer709, #_idContainer718, #_idContainer727, #_idContainer736, #_idContainer745, #_idContainer754, #_idContainer763, #_idContainer811, #_idContainer820, #_idContainer829, #_idContainer838, #_idContainer847, #_idContainer856, #_idContainer865, #_idContainer874, #_idContainer922, #_idContainer931, #_idContainer940, #_idContainer949, #_idContainer958, #_idContainer967, #_idContainer976, #_idContainer985, #_idContainer1022, #_idContainer1031, #_idContainer1040, #_idContainer1049, #_idContainer1058, #_idContainer1067, #_idContainer1076, #_idContainer1085 {
+	-webkit-transform:translate(0.000px,10.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:37.66px;
+	height:8.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(145.920px,-6.661px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(0.000px,10.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
-	width:40.64px;
+	width:8.00px;
 }
-#_idContainer011, #_idContainer021, #_idContainer031, #_idContainer041, #_idContainer051, #_idContainer061, #_idContainer071, #_idContainer081, #_idContainer090, #_idContainer139, #_idContainer149, #_idContainer159, #_idContainer169, #_idContainer179, #_idContainer189, #_idContainer199, #_idContainer209, #_idContainer218, #_idContainer253, #_idContainer263, #_idContainer273, #_idContainer283, #_idContainer293, #_idContainer303, #_idContainer313, #_idContainer323, #_idContainer332, #_idContainer382, #_idContainer392, #_idContainer402, #_idContainer412, #_idContainer422, #_idContainer432, #_idContainer442, #_idContainer452, #_idContainer461, #_idContainer479, #_idContainer489, #_idContainer499, #_idContainer509, #_idContainer519, #_idContainer529, #_idContainer539, #_idContainer549, #_idContainer558, #_idContainer576, #_idContainer586, #_idContainer596, #_idContainer606, #_idContainer616, #_idContainer626, #_idContainer636, #_idContainer646, #_idContainer655, #_idContainer673, #_idContainer683, #_idContainer693, #_idContainer703, #_idContainer713, #_idContainer723, #_idContainer733, #_idContainer743, #_idContainer752, #_idContainer770, #_idContainer780, #_idContainer790, #_idContainer800, #_idContainer810, #_idContainer820, #_idContainer830, #_idContainer840, #_idContainer849, #_idContainer867, #_idContainer877, #_idContainer887, #_idContainer897, #_idContainer907, #_idContainer917, #_idContainer927, #_idContainer937, #_idContainer946, #_idContainer980, #_idContainer990, #_idContainer1000, #_idContainer1010, #_idContainer1020, #_idContainer1030, #_idContainer1040, #_idContainer1050, #_idContainer1059 {
+#_idContainer028, #_idContainer037, #_idContainer046, #_idContainer055, #_idContainer064, #_idContainer073, #_idContainer082, #_idContainer091, #_idContainer167, #_idContainer176, #_idContainer185, #_idContainer194, #_idContainer203, #_idContainer212, #_idContainer221, #_idContainer230, #_idContainer278, #_idContainer287, #_idContainer296, #_idContainer305, #_idContainer314, #_idContainer323, #_idContainer332, #_idContainer341, #_idContainer389, #_idContainer398, #_idContainer407, #_idContainer416, #_idContainer425, #_idContainer434, #_idContainer443, #_idContainer452, #_idContainer500, #_idContainer509, #_idContainer518, #_idContainer527, #_idContainer536, #_idContainer545, #_idContainer554, #_idContainer563, #_idContainer611, #_idContainer620, #_idContainer629, #_idContainer638, #_idContainer647, #_idContainer656, #_idContainer665, #_idContainer674, #_idContainer702, #_idContainer711, #_idContainer720, #_idContainer729, #_idContainer738, #_idContainer747, #_idContainer756, #_idContainer765, #_idContainer813, #_idContainer822, #_idContainer831, #_idContainer840, #_idContainer849, #_idContainer858, #_idContainer867, #_idContainer876, #_idContainer924, #_idContainer933, #_idContainer942, #_idContainer951, #_idContainer960, #_idContainer969, #_idContainer978, #_idContainer987, #_idContainer1024, #_idContainer1033, #_idContainer1042, #_idContainer1051, #_idContainer1060, #_idContainer1069, #_idContainer1078, #_idContainer1087 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:30.00px;
+	height:10.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
@@ -567,117 +1974,167 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer012, #_idContainer140, #_idContainer254, #_idContainer383, #_idContainer480, #_idContainer577, #_idContainer674, #_idContainer771, #_idContainer868, #_idContainer981 {
-	-webkit-transform:translate(84.639px,156.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer029, #_idContainer038, #_idContainer047, #_idContainer056, #_idContainer065, #_idContainer074, #_idContainer083, #_idContainer092, #_idContainer168, #_idContainer177, #_idContainer186, #_idContainer195, #_idContainer204, #_idContainer213, #_idContainer222, #_idContainer231, #_idContainer279, #_idContainer288, #_idContainer297, #_idContainer306, #_idContainer315, #_idContainer324, #_idContainer333, #_idContainer342, #_idContainer390, #_idContainer399, #_idContainer408, #_idContainer417, #_idContainer426, #_idContainer435, #_idContainer444, #_idContainer453, #_idContainer501, #_idContainer510, #_idContainer519, #_idContainer528, #_idContainer537, #_idContainer546, #_idContainer555, #_idContainer564, #_idContainer612, #_idContainer621, #_idContainer630, #_idContainer639, #_idContainer648, #_idContainer657, #_idContainer666, #_idContainer675, #_idContainer703, #_idContainer712, #_idContainer721, #_idContainer730, #_idContainer739, #_idContainer748, #_idContainer757, #_idContainer766, #_idContainer814, #_idContainer823, #_idContainer832, #_idContainer841, #_idContainer850, #_idContainer859, #_idContainer868, #_idContainer877, #_idContainer925, #_idContainer934, #_idContainer943, #_idContainer952, #_idContainer961, #_idContainer970, #_idContainer979, #_idContainer988, #_idContainer1025, #_idContainer1034, #_idContainer1043, #_idContainer1052, #_idContainer1061, #_idContainer1070, #_idContainer1079, #_idContainer1088 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	background-image:url(../image/18.png);
+	background-repeat:no-repeat;
+	background-size:cover;
+	height:17.24px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer030, #_idContainer039, #_idContainer048, #_idContainer057, #_idContainer066, #_idContainer075, #_idContainer084, #_idContainer093, #_idContainer169, #_idContainer178, #_idContainer187, #_idContainer196, #_idContainer205, #_idContainer214, #_idContainer223, #_idContainer232, #_idContainer280, #_idContainer289, #_idContainer298, #_idContainer307, #_idContainer316, #_idContainer325, #_idContainer334, #_idContainer343, #_idContainer391, #_idContainer400, #_idContainer409, #_idContainer418, #_idContainer427, #_idContainer436, #_idContainer445, #_idContainer454, #_idContainer502, #_idContainer511, #_idContainer520, #_idContainer529, #_idContainer538, #_idContainer547, #_idContainer556, #_idContainer565, #_idContainer613, #_idContainer622, #_idContainer631, #_idContainer640, #_idContainer649, #_idContainer658, #_idContainer667, #_idContainer676, #_idContainer704, #_idContainer713, #_idContainer722, #_idContainer731, #_idContainer740, #_idContainer749, #_idContainer758, #_idContainer767, #_idContainer815, #_idContainer824, #_idContainer833, #_idContainer842, #_idContainer851, #_idContainer860, #_idContainer869, #_idContainer878, #_idContainer926, #_idContainer935, #_idContainer944, #_idContainer953, #_idContainer962, #_idContainer971, #_idContainer980, #_idContainer989, #_idContainer1026, #_idContainer1035, #_idContainer1044, #_idContainer1053, #_idContainer1062, #_idContainer1071, #_idContainer1080, #_idContainer1089 {
+	-webkit-transform:translate(4.839px,1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:8.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(4.839px,1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:8.00px;
+}
+#_idContainer031, #_idContainer040, #_idContainer049, #_idContainer058, #_idContainer067, #_idContainer076, #_idContainer085, #_idContainer094, #_idContainer170, #_idContainer179, #_idContainer188, #_idContainer197, #_idContainer206, #_idContainer215, #_idContainer224, #_idContainer233, #_idContainer281, #_idContainer290, #_idContainer299, #_idContainer308, #_idContainer317, #_idContainer326, #_idContainer335, #_idContainer344, #_idContainer392, #_idContainer401, #_idContainer410, #_idContainer419, #_idContainer428, #_idContainer437, #_idContainer446, #_idContainer455, #_idContainer503, #_idContainer512, #_idContainer521, #_idContainer530, #_idContainer539, #_idContainer548, #_idContainer557, #_idContainer566, #_idContainer614, #_idContainer623, #_idContainer632, #_idContainer641, #_idContainer650, #_idContainer659, #_idContainer668, #_idContainer677, #_idContainer705, #_idContainer714, #_idContainer723, #_idContainer732, #_idContainer741, #_idContainer750, #_idContainer759, #_idContainer768, #_idContainer816, #_idContainer825, #_idContainer834, #_idContainer843, #_idContainer852, #_idContainer861, #_idContainer870, #_idContainer879, #_idContainer927, #_idContainer936, #_idContainer945, #_idContainer954, #_idContainer963, #_idContainer972, #_idContainer981, #_idContainer990, #_idContainer1027, #_idContainer1036, #_idContainer1045, #_idContainer1054, #_idContainer1063, #_idContainer1072, #_idContainer1081, #_idContainer1090 {
+	-webkit-transform:translate(0.000px,9.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:10.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,9.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:186.56px;
+}
+#_idContainer032, #_idContainer171, #_idContainer282, #_idContainer393, #_idContainer504, #_idContainer615, #_idContainer706, #_idContainer817, #_idContainer928, #_idContainer1028 {
+	-webkit-transform:translate(84.640px,216.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,156.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,216.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer022, #_idContainer150, #_idContainer264, #_idContainer393, #_idContainer490, #_idContainer587, #_idContainer684, #_idContainer781, #_idContainer878, #_idContainer991 {
-	-webkit-transform:translate(84.639px,176.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer041, #_idContainer180, #_idContainer291, #_idContainer402, #_idContainer513, #_idContainer624, #_idContainer715, #_idContainer826, #_idContainer937, #_idContainer1037 {
+	-webkit-transform:translate(84.640px,246.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,176.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,246.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer032, #_idContainer160, #_idContainer274, #_idContainer403, #_idContainer500, #_idContainer597, #_idContainer694, #_idContainer791, #_idContainer888, #_idContainer1001 {
-	-webkit-transform:translate(84.639px,196.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer050, #_idContainer189, #_idContainer300, #_idContainer411, #_idContainer522, #_idContainer633, #_idContainer724, #_idContainer835, #_idContainer946, #_idContainer1046 {
+	-webkit-transform:translate(84.640px,276.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,196.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,276.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer042, #_idContainer170, #_idContainer284, #_idContainer413, #_idContainer510, #_idContainer607, #_idContainer704, #_idContainer801, #_idContainer898, #_idContainer1011 {
-	-webkit-transform:translate(84.639px,216.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer059, #_idContainer198, #_idContainer309, #_idContainer420, #_idContainer531, #_idContainer642, #_idContainer733, #_idContainer844, #_idContainer955, #_idContainer1055 {
+	-webkit-transform:translate(84.640px,306.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,216.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,306.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer052, #_idContainer180, #_idContainer294, #_idContainer423, #_idContainer520, #_idContainer617, #_idContainer714, #_idContainer811, #_idContainer908, #_idContainer1021 {
-	-webkit-transform:translate(84.639px,236.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer068, #_idContainer207, #_idContainer318, #_idContainer429, #_idContainer540, #_idContainer651, #_idContainer742, #_idContainer853, #_idContainer964, #_idContainer1064 {
+	-webkit-transform:translate(84.640px,336.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,236.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,336.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer062, #_idContainer190, #_idContainer304, #_idContainer433, #_idContainer530, #_idContainer627, #_idContainer724, #_idContainer821, #_idContainer918, #_idContainer1031 {
-	-webkit-transform:translate(84.639px,256.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer077, #_idContainer216, #_idContainer327, #_idContainer438, #_idContainer549, #_idContainer660, #_idContainer751, #_idContainer862, #_idContainer973, #_idContainer1073 {
+	-webkit-transform:translate(84.640px,366.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,256.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,366.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer072, #_idContainer200, #_idContainer314, #_idContainer443, #_idContainer540, #_idContainer637, #_idContainer734, #_idContainer831, #_idContainer928, #_idContainer1041 {
-	-webkit-transform:translate(84.639px,276.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer086, #_idContainer225, #_idContainer336, #_idContainer447, #_idContainer558, #_idContainer669, #_idContainer760, #_idContainer871, #_idContainer982, #_idContainer1082 {
+	-webkit-transform:translate(84.640px,396.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,276.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,396.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer082, #_idContainer210, #_idContainer324, #_idContainer453, #_idContainer550, #_idContainer647, #_idContainer744, #_idContainer841, #_idContainer938, #_idContainer1051 {
-	-webkit-transform:translate(84.639px,296.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer095, #_idContainer234, #_idContainer345, #_idContainer456, #_idContainer567, #_idContainer678, #_idContainer769, #_idContainer880, #_idContainer991, #_idContainer1091 {
+	-webkit-transform:translate(84.640px,426.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:30.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(84.639px,296.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(84.640px,426.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer089, #_idContainer1058 {
-	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:32.00px;
-	left:0px;
+#_idContainer096, #_idContainer235, #_idContainer346, #_idContainer457, #_idContainer568, #_idContainer679, #_idContainer770, #_idContainer881, #_idContainer992, #_idContainer1092 {
+	height:40px;
+	left:65px;
 	position:absolute;
-	top:0px;
-	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:186.56px;
+	top:156px;
+	width:40px;
 }
-#_idContainer091, #_idContainer219, #_idContainer333, #_idContainer462, #_idContainer559, #_idContainer656, #_idContainer753, #_idContainer850, #_idContainer947, #_idContainer1060 {
-	-webkit-transform:translate(84.639px,396.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:30.00px;
-	left:0px;
+#_idContainer097 {
+	height:60px;
+	left:883px;
 	position:absolute;
-	top:0px;
-	transform:translate(84.639px,396.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:186.56px;
+	top:686px;
+	width:60px;
 }
-#_idContainer092, #_idContainer093, #_idContainer107, #_idContainer108, #_idContainer114 {
+#_idContainer098 {
+	height:60px;
+	left:967px;
+	position:absolute;
+	top:686px;
+	width:60px;
+}
+#_idContainer099 {
+	height:60px;
+	left:1051px;
+	position:absolute;
+	top:686px;
+	width:60px;
+}
+#_idContainer100 {
+	height:60px;
+	left:1135px;
+	position:absolute;
+	top:686px;
+	width:60px;
+}
+#_idContainer101, #_idContainer102, #_idContainer113, #_idContainer114, #_idContainer116, #_idContainer117, #_idContainer123 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -688,7 +2145,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer094 {
+#_idContainer103 {
 	-webkit-transform:translate(960.160px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -699,7 +2156,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer095 {
+#_idContainer104 {
 	-webkit-transform:translate(-0.001px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -710,7 +2167,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer096, #_idContainer098, #_idContainer099, #_idContainer110, #_idContainer111 {
+#_idContainer105, #_idContainer107, #_idContainer108, #_idContainer119, #_idContainer120 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -721,7 +2178,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer097 {
+#_idContainer106 {
 	-webkit-transform:translate(1008.800px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -732,7 +2189,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer100 {
+#_idContainer109 {
 	-webkit-transform:translate(765.600px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -743,62 +2200,29 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer101 {
-	-webkit-transform:translate(6.002px,7.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer110, #_idContainer111 {
+	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:247.36px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(6.002px,7.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:164.24px;
-}
-#_idContainer102 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:262.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
 	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
-	width:170.24px;
+	width:186.56px;
 }
-#_idContainer103 {
-	-webkit-transform:translate(587.360px,412.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer112 {
+	-webkit-transform:translate(571.040px,419.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:262.00px;
+	height:247.36px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(587.360px,412.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(571.040px,419.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
-	width:170.24px;
+	width:186.56px;
 }
-#_idContainer104 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:175.92px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:259.16px;
-}
-#_idContainer105 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:246.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:259.16px;
-}
-#_idContainer106 {
+#_idContainer115 {
 	-webkit-transform:translate(327.839px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -807,9 +2231,9 @@ span.CharOverride-15 {
 	top:0px;
 	transform:translate(327.839px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
-	width:259.16px;
+	width:235.20px;
 }
-#_idContainer109 {
+#_idContainer118 {
 	-webkit-transform:translate(765.600px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -820,7 +2244,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer112 {
+#_idContainer121 {
 	-webkit-transform:translate(571.040px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -831,18 +2255,18 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer113 {
-	-webkit-transform:translate(0.000px,60.368px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer122 {
+	-webkit-transform:translate(0.000px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:185.63px;
+	height:246.00px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(0.000px,60.368px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(0.000px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer115 {
+#_idContainer124 {
 	-webkit-transform:translate(327.839px,165.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:246.00px;
@@ -853,41 +2277,30 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer116, #_idContainer220, #_idContainer348, #_idContainer463, #_idContainer560, #_idContainer657, #_idContainer754, #_idContainer851 {
+#_idContainer125, #_idContainer237, #_idContainer348, #_idContainer459, #_idContainer570, #_idContainer681, #_idContainer772, #_idContainer883 {
 	-webkit-perspective:1px;
-	background-image:url(../image/65.png);
+	background-image:url(../image/62.png);
 	background-repeat:no-repeat;
 	background-size:cover;
-	height:180px;
+	height:150px;
 	left:85px;
 	position:absolute;
-	top:496px;
+	top:526px;
 	width:235px;
 }
-#_idContainer117, #_idContainer464, #_idContainer561, #_idContainer658, #_idContainer755, #_idContainer852 {
+#_idContainer126, #_idContainer238, #_idContainer370, #_idContainer460, #_idContainer571, #_idContainer682, #_idContainer773, #_idContainer884 {
 	-webkit-perspective:1px;
-	background-image:url(../image/66.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60px;
-	left:912px;
-	position:absolute;
-	top:686px;
-	width:284px;
-}
-#_idContainer118, #_idContainer221, #_idContainer368, #_idContainer465, #_idContainer562, #_idContainer659, #_idContainer756, #_idContainer853 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(1008.799px,1.039px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform:translate(1008.799px,20.358px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:190.76px;
+	height:170.84px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(1008.799px,1.039px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(1008.799px,20.358px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:186.56px;
 }
-#_idContainer119, #_idContainer222, #_idContainer369, #_idContainer466, #_idContainer563, #_idContainer660, #_idContainer757, #_idContainer854 {
+#_idContainer127, #_idContainer239, #_idContainer371, #_idContainer461, #_idContainer572, #_idContainer683, #_idContainer774, #_idContainer885 {
 	-webkit-perspective:1px;
 	-webkit-transform:translate(960.159px,64.760px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
@@ -899,508 +2312,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:235.20px;
 }
-#_idContainer120, #_idContainer122, #_idContainer124, #_idContainer223, #_idContainer225, #_idContainer226, #_idContainer228, #_idContainer229, #_idContainer231, #_idContainer232, #_idContainer234, #_idContainer235, #_idContainer237, #_idContainer238, #_idContainer240 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:510.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:867.52px;
-}
-#_idContainer121, #_idContainer123, #_idContainer125, #_idContainer241 {
-	-webkit-transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:510.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:867.52px;
-}
-#_idContainer126 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:526.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:873.52px;
-}
-#_idContainer127 {
-	-webkit-transform:translate(327.839px,160.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:526.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(327.839px,160.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:873.52px;
-}
-#_idContainer128, #_idContainer242, #_idContainer371, #_idContainer468, #_idContainer565, #_idContainer662, #_idContainer759, #_idContainer856 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:120.85px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer129, #_idContainer243, #_idContainer372, #_idContainer469, #_idContainer566, #_idContainer663, #_idContainer760, #_idContainer857 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(0.000px,-26.711px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:171.43px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,-26.711px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer133, #_idContainer143, #_idContainer153, #_idContainer163, #_idContainer173, #_idContainer183, #_idContainer193, #_idContainer203, #_idContainer213, #_idContainer247, #_idContainer257, #_idContainer267, #_idContainer277, #_idContainer287, #_idContainer297, #_idContainer307, #_idContainer317, #_idContainer327, #_idContainer376, #_idContainer386, #_idContainer396, #_idContainer406, #_idContainer416, #_idContainer426, #_idContainer436, #_idContainer446, #_idContainer456, #_idContainer473, #_idContainer483, #_idContainer493, #_idContainer503, #_idContainer513, #_idContainer523, #_idContainer533, #_idContainer543, #_idContainer553, #_idContainer570, #_idContainer580, #_idContainer590, #_idContainer600, #_idContainer610, #_idContainer620, #_idContainer630, #_idContainer640, #_idContainer650, #_idContainer667, #_idContainer677, #_idContainer687, #_idContainer697, #_idContainer707, #_idContainer717, #_idContainer727, #_idContainer737, #_idContainer747, #_idContainer764, #_idContainer774, #_idContainer784, #_idContainer794, #_idContainer804, #_idContainer814, #_idContainer824, #_idContainer834, #_idContainer844, #_idContainer861, #_idContainer871, #_idContainer881, #_idContainer891, #_idContainer901, #_idContainer911, #_idContainer921, #_idContainer931, #_idContainer941 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:17.24px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,-3.351px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:186.56px;
-}
-#_idContainer137, #_idContainer147, #_idContainer157, #_idContainer167, #_idContainer177, #_idContainer187, #_idContainer197, #_idContainer207, #_idContainer251, #_idContainer261, #_idContainer271, #_idContainer281, #_idContainer291, #_idContainer301, #_idContainer311, #_idContainer321, #_idContainer380, #_idContainer390, #_idContainer400, #_idContainer410, #_idContainer420, #_idContainer430, #_idContainer440, #_idContainer450, #_idContainer477, #_idContainer487, #_idContainer497, #_idContainer507, #_idContainer517, #_idContainer527, #_idContainer537, #_idContainer547, #_idContainer574, #_idContainer584, #_idContainer594, #_idContainer604, #_idContainer614, #_idContainer624, #_idContainer634, #_idContainer644, #_idContainer671, #_idContainer681, #_idContainer691, #_idContainer701, #_idContainer711, #_idContainer721, #_idContainer731, #_idContainer741, #_idContainer768, #_idContainer778, #_idContainer788, #_idContainer798, #_idContainer808, #_idContainer818, #_idContainer828, #_idContainer838, #_idContainer865, #_idContainer875, #_idContainer885, #_idContainer895, #_idContainer905, #_idContainer915, #_idContainer925, #_idContainer935 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(0.000px,6.649px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:17.24px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,6.649px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:186.56px;
-}
-#_idContainer138, #_idContainer148, #_idContainer158, #_idContainer168, #_idContainer178, #_idContainer188, #_idContainer198, #_idContainer208, #_idContainer252, #_idContainer262, #_idContainer272, #_idContainer282, #_idContainer292, #_idContainer302, #_idContainer312, #_idContainer322, #_idContainer381, #_idContainer391, #_idContainer401, #_idContainer411, #_idContainer421, #_idContainer431, #_idContainer441, #_idContainer451, #_idContainer478, #_idContainer488, #_idContainer498, #_idContainer508, #_idContainer518, #_idContainer528, #_idContainer538, #_idContainer548, #_idContainer575, #_idContainer585, #_idContainer595, #_idContainer605, #_idContainer615, #_idContainer625, #_idContainer635, #_idContainer645, #_idContainer672, #_idContainer682, #_idContainer692, #_idContainer702, #_idContainer712, #_idContainer722, #_idContainer732, #_idContainer742, #_idContainer769, #_idContainer779, #_idContainer789, #_idContainer799, #_idContainer809, #_idContainer819, #_idContainer829, #_idContainer839, #_idContainer866, #_idContainer876, #_idContainer886, #_idContainer896, #_idContainer906, #_idContainer916, #_idContainer926, #_idContainer936 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(145.920px,-6.661px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:37.66px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(145.920px,-6.661px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:40.64px;
-}
-#_idContainer217, #_idContainer331, #_idContainer460, #_idContainer557, #_idContainer654, #_idContainer751, #_idContainer848, #_idContainer945 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:32.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,-1.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:186.56px;
-}
-#_idContainer224 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(40.639px,24.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/136.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(40.639px,24.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer227 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(40.639px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/137.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(40.639px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer230 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(535.040px,420.078px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/138.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(535.040px,420.078px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer233 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(40.639px,24.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/139.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(40.639px,24.999px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer236 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(40.639px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/140.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(40.639px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer239 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(543.039px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/141.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(543.039px,420.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:283.84px;
-}
-#_idContainer334, #_idContainer337, #_idContainer341, #_idContainer344 {
-	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:52.03px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:52.03px;
-}
-#_idContainer335, #_idContainer342 {
-	-webkit-transform:translate(14.849px,6.703px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.62px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(14.849px,6.703px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:22.33px;
-}
-#_idContainer336, #_idContainer339, #_idContainer343, #_idContainer346 {
-	-webkit-transform:translate(-0.001px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:52.03px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(-0.001px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:52.03px;
-}
-#_idContainer338, #_idContainer345 {
-	-webkit-transform:translate(13.549px,5.403px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:41.22px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(13.549px,5.403px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:24.93px;
-}
-#_idContainer340 {
-	-webkit-transform:translate(1143.328px,394.983px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:52.03px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(1143.328px,394.983px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:52.03px;
-}
-#_idContainer347 {
-	-webkit-transform:translate(379.872px,394.983px) rotate(180.000deg) skew(0.000deg) scale(1.000,-1.000);
-	-webkit-transform-origin:0% 0%;
-	height:52.03px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(379.872px,394.983px) rotate(180.000deg) skew(0.000deg) scale(1.000,-1.000);
-	transform-origin:0% 0%;
-	width:52.03px;
-}
-#_idContainer349 {
-	-webkit-perspective:1px;
-	background-image:url(../image/215.png);
-	background-repeat:no-repeat;
-	background-size:cover;
-	height:60px;
-	left:863px;
-	position:absolute;
-	top:686px;
-	width:332px;
-}
-#_idContainer350 {
-	-webkit-transform:translate(684.533px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(684.533px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer351 {
-	-webkit-transform:translate(506.186px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(506.186px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer352 {
-	-webkit-transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer353 {
-	-webkit-transform:translate(684.533px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(684.533px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer354 {
-	-webkit-transform:translate(506.186px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(506.186px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer355 {
-	-webkit-transform:translate(327.839px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(327.839px,338.666px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer356 {
-	-webkit-transform:translate(684.533px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(684.533px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer357 {
-	-webkit-transform:translate(506.186px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(506.186px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer358 {
-	-webkit-transform:translate(327.839px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:164.67px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(327.839px,511.333px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:170.35px;
-}
-#_idContainer359 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(541.859px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(541.859px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer360 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(541.859px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(541.859px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer361 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(541.859px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(541.859px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer362 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(720.206px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(720.206px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer363 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(720.206px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(720.206px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer364 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(720.206px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(720.206px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer365 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(363.513px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(363.513px,225.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer366 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(363.513px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(363.513px,395.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer367 {
-	-webkit-perspective:1px;
-	-webkit-transform:translate(363.513px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:38.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(363.513px,575.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:99.00px;
-}
-#_idContainer370 {
-	-webkit-transform:translate(862.879px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:510.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(862.879px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:332.48px;
-}
-#_idContainer467, #_idContainer564, #_idContainer661, #_idContainer758, #_idContainer855 {
+#_idContainer128, #_idContainer684 {
 	-webkit-transform:translate(327.840px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:510.00px;
@@ -1411,7 +2323,102 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:867.52px;
 }
-#_idContainer948, #_idContainer954, #_idContainer960 {
+#_idContainer129, #_idContainer130, #_idContainer131, #_idContainer132, #_idContainer133, #_idContainer134, #_idContainer240, #_idContainer241, #_idContainer242, #_idContainer243, #_idContainer244, #_idContainer245, #_idContainer349, #_idContainer350, #_idContainer351, #_idContainer352, #_idContainer353, #_idContainer354, #_idContainer462, #_idContainer463, #_idContainer464, #_idContainer465, #_idContainer466, #_idContainer467, #_idContainer573, #_idContainer574, #_idContainer575, #_idContainer576, #_idContainer577, #_idContainer578, #_idContainer775, #_idContainer776, #_idContainer777, #_idContainer778, #_idContainer779, #_idContainer780, #_idContainer886, #_idContainer887, #_idContainer888, #_idContainer889, #_idContainer890, #_idContainer891 {
+	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:510.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:867.52px;
+}
+#_idContainer135, #_idContainer246, #_idContainer355, #_idContainer468, #_idContainer579, #_idContainer781, #_idContainer892 {
+	-webkit-transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:510.00px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(327.839px,166.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:867.52px;
+}
+#_idContainer136, #_idContainer139, #_idContainer143, #_idContainer146, #_idContainer247, #_idContainer250, #_idContainer254, #_idContainer257, #_idContainer356, #_idContainer359, #_idContainer363, #_idContainer366, #_idContainer469, #_idContainer472, #_idContainer476, #_idContainer479, #_idContainer580, #_idContainer583, #_idContainer587, #_idContainer590, #_idContainer782, #_idContainer785, #_idContainer789, #_idContainer792, #_idContainer893, #_idContainer896, #_idContainer900, #_idContainer903 {
+	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:52.03px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:52.03px;
+}
+#_idContainer137, #_idContainer144, #_idContainer248, #_idContainer255, #_idContainer357, #_idContainer364, #_idContainer470, #_idContainer477, #_idContainer581, #_idContainer588, #_idContainer783, #_idContainer790, #_idContainer894, #_idContainer901 {
+	-webkit-transform:translate(14.849px,6.703px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:38.62px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(14.849px,6.703px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:22.33px;
+}
+#_idContainer138, #_idContainer141, #_idContainer145, #_idContainer148, #_idContainer249, #_idContainer252, #_idContainer256, #_idContainer259, #_idContainer358, #_idContainer361, #_idContainer365, #_idContainer368, #_idContainer471, #_idContainer474, #_idContainer478, #_idContainer481, #_idContainer582, #_idContainer585, #_idContainer589, #_idContainer592, #_idContainer784, #_idContainer787, #_idContainer791, #_idContainer794, #_idContainer895, #_idContainer898, #_idContainer902, #_idContainer905 {
+	-webkit-transform:translate(-0.001px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:52.03px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(-0.001px,-0.001px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:52.03px;
+}
+#_idContainer140, #_idContainer147, #_idContainer251, #_idContainer258, #_idContainer360, #_idContainer367, #_idContainer473, #_idContainer480, #_idContainer584, #_idContainer591, #_idContainer786, #_idContainer793, #_idContainer897, #_idContainer904 {
+	-webkit-transform:translate(13.549px,5.403px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:41.22px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(13.549px,5.403px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:24.93px;
+}
+#_idContainer142, #_idContainer253, #_idContainer362, #_idContainer475, #_idContainer586, #_idContainer788, #_idContainer899 {
+	-webkit-transform:translate(1143.328px,394.983px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	-webkit-transform-origin:0% 0%;
+	height:52.03px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(1143.328px,394.983px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform-origin:0% 0%;
+	width:52.03px;
+}
+#_idContainer149, #_idContainer260, #_idContainer369, #_idContainer482, #_idContainer593, #_idContainer795, #_idContainer906 {
+	-webkit-transform:translate(379.872px,394.983px) rotate(180.000deg) skew(0.000deg) scale(1.000,-1.000);
+	-webkit-transform-origin:0% 0%;
+	height:52.03px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	transform:translate(379.872px,394.983px) rotate(180.000deg) skew(0.000deg) scale(1.000,-1.000);
+	transform-origin:0% 0%;
+	width:52.03px;
+}
+#_idContainer236, #_idContainer347, #_idContainer458, #_idContainer569, #_idContainer680, #_idContainer771, #_idContainer882, #_idContainer993, #_idContainer1093 {
+	height:23px;
+	left:101px;
+	position:absolute;
+	top:537px;
+	width:23px;
+}
+#_idContainer994, #_idContainer1000 {
 	-webkit-transform:translate(84.639px,83.309px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:33.69px;
@@ -1422,7 +2429,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:867.52px;
 }
-#_idContainer949, #_idContainer955, #_idContainer961 {
+#_idContainer995, #_idContainer1001 {
 	-webkit-transform:translate(84.639px,126.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:560.00px;
@@ -1433,7 +2440,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:1110.72px;
 }
-#_idContainer950, #_idContainer956 {
+#_idContainer996, #_idContainer1002 {
 	-webkit-transform:translate(84.639px,126.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:560.00px;
@@ -1444,10 +2451,10 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:332.48px;
 }
-#_idContainer951, #_idContainer957, #_idContainer965 {
+#_idContainer997, #_idContainer1003 {
 	-webkit-transform:translate(41.000px,-16.983px) rotate(45.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/634.png);
+	background-image:url(../image/602.png);
 	background-repeat:no-repeat;
 	background-size:cover;
 	height:82.00px;
@@ -1458,10 +2465,10 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:82.00px;
 }
-#_idContainer952, #_idContainer958, #_idContainer966 {
+#_idContainer998, #_idContainer1004 {
 	-webkit-transform:translate(0.000px,0.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/635.png);
+	background-image:url(../image/603.png);
 	background-repeat:no-repeat;
 	background-size:cover;
 	height:82.00px;
@@ -1472,7 +2479,7 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:82.00px;
 }
-#_idContainer953, #_idContainer959, #_idContainer967 {
+#_idContainer999, #_idContainer1005 {
 	-webkit-transform:translate(1148.719px,90.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
 	height:82.00px;
@@ -1483,51 +2490,15 @@ span.CharOverride-15 {
 	transform-origin:0% 0%;
 	width:82.00px;
 }
-#_idContainer962 {
-	-webkit-transform:translate(-59.558px,-81.216px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+#_idContainer1006 {
+	-webkit-perspective:1px;
+	-webkit-transform:translate(765.599px,22.849px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	-webkit-transform-origin:0% 0%;
-	height:722.43px;
+	height:134.15px;
 	left:0px;
 	position:absolute;
 	top:0px;
-	transform:translate(-59.558px,-81.216px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:428.92px;
-}
-#_idContainer963 {
-	-webkit-transform:translate(84.639px,126.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	background-image:url(../image/642.png);
-	background-repeat:no-repeat;
-	background-size:contain;
-	height:560.00px;
-	left:0px;
-	overflow:hidden;
-	position:absolute;
-	top:0px;
-	transform:translate(84.639px,126.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:291.84px;
-}
-#_idContainer964 {
-	-webkit-transform:translate(0.000px,86.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:714.00px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(0.000px,86.000px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	transform-origin:0% 0%;
-	width:465.76px;
-}
-#_idContainer968 {
-	-webkit-transform:translate(765.599px,13.774px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
-	-webkit-transform-origin:0% 0%;
-	height:143.23px;
-	left:0px;
-	position:absolute;
-	top:0px;
-	transform:translate(765.599px,13.774px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
+	transform:translate(765.599px,22.849px) rotate(0.000deg) skew(0.000deg) scale(1.000,1.000);
 	transform-origin:0% 0%;
 	width:429.76px;
 }
@@ -1541,174 +2512,166 @@ img._idGenObjectAttribute-2 {
 	position:absolute;
 	top:0px;
 }
-div._idGenObjectAttribute-3 {
-	height:560px;
-	left:0px;
-	overflow:hidden;
-	position:absolute;
-	top:0px;
-	width:292px;
-}
 div._idGenObjectStyle-Disabled {
 	background-color:transparent;
 	border-width:0px;
 }
 div._idGenPlayAnimation-1 {
 	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-0;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-0;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-2 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:1.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-1;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:1.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-1;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-3 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:2.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-2;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:2.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-2;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-4 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:3.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-3;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:3.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-3;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-5 {
 	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-4;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-4;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-6 {
 	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-5;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-5;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-7 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:1.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-6;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:1.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-6;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-8 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:2.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-7;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:2.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-7;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-9 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:3.000s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-8;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:3.000s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-8;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-10 {
 	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-9;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-9;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
@@ -1730,33 +2693,33 @@ div._idGenPlayAnimation-11 {
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-12 {
-	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-11;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
-	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-11;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-13 {
 	-webkit-animation-delay:0.000s;
-	-webkit-animation-duration:0.333s;
+	-webkit-animation-duration:1.000s;
 	-webkit-animation-fill-mode:forwards;
-	-webkit-animation-iteration-count:1;
+	-webkit-animation-iteration-count:infinite;
 	-webkit-animation-name:_idGenKeyFrames-12;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
-	animation-duration:0.333s;
+	animation-duration:1.000s;
 	animation-fill-mode:forwards;
-	animation-iteration-count:1;
+	animation-iteration-count:infinite;
 	animation-name:_idGenKeyFrames-12;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
@@ -1778,46 +2741,374 @@ div._idGenPlayAnimation-14 {
 	transform-origin:50% 50%;
 }
 div._idGenPlayAnimation-15 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-14;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-14;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-16 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-15;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-15;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-17 {
 	-webkit-animation-delay:0.000s;
 	-webkit-animation-duration:0.333s;
 	-webkit-animation-fill-mode:forwards;
 	-webkit-animation-iteration-count:1;
-	-webkit-animation-name:_idGenKeyFrames-14;
+	-webkit-animation-name:_idGenKeyFrames-16;
 	-webkit-animation-timing-function:linear;
 	-webkit-transform-origin:50% 50%;
 	animation-delay:0.000s;
 	animation-duration:0.333s;
 	animation-fill-mode:forwards;
 	animation-iteration-count:1;
-	animation-name:_idGenKeyFrames-14;
+	animation-name:_idGenKeyFrames-16;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-18 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-17;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-17;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-19 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-18;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-18;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-20 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:0.333s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:1;
+	-webkit-animation-name:_idGenKeyFrames-19;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:0.333s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:1;
+	animation-name:_idGenKeyFrames-19;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-21 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-20;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-20;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-22 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-21;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-21;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-23 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:0.333s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:1;
+	-webkit-animation-name:_idGenKeyFrames-22;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:0.333s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:1;
+	animation-name:_idGenKeyFrames-22;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-24 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-23;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-23;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-25 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-24;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-24;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-26 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:0.333s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:1;
+	-webkit-animation-name:_idGenKeyFrames-25;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:0.333s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:1;
+	animation-name:_idGenKeyFrames-25;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-27 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-26;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-26;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-28 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-27;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-27;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-29 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:0.333s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:1;
+	-webkit-animation-name:_idGenKeyFrames-28;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:0.333s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:1;
+	animation-name:_idGenKeyFrames-28;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-30 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-29;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-29;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-31 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-30;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-30;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-32 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:0.333s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:1;
+	-webkit-animation-name:_idGenKeyFrames-31;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:0.333s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:1;
+	animation-name:_idGenKeyFrames-31;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-33 {
+	-webkit-animation-delay:0.333s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-32;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.333s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-32;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-34 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-33;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-33;
+	animation-timing-function:linear;
+	transform-origin:50% 50%;
+}
+div._idGenPlayAnimation-35 {
+	-webkit-animation-delay:0.000s;
+	-webkit-animation-duration:1.000s;
+	-webkit-animation-fill-mode:forwards;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-name:_idGenKeyFrames-34;
+	-webkit-animation-timing-function:linear;
+	-webkit-transform-origin:50% 50%;
+	animation-delay:0.000s;
+	animation-duration:1.000s;
+	animation-fill-mode:forwards;
+	animation-iteration-count:infinite;
+	animation-name:_idGenKeyFrames-34;
 	animation-timing-function:linear;
 	transform-origin:50% 50%;
 }
 div._idGenAnimationStart-1 {
-	-webkit-transform:translate(307px,0px) ;
+	-webkit-transform:rotate(0deg) ;
 	-webkit-transform-origin:50% 50%;
-	opacity:0;
-	transform:translate(307px,0px) ;
+	transform:rotate(0deg) ;
 	transform-origin:50% 50%;
 }
 div._idGenAnimationStart-2 {
-	-webkit-transform:translate(-1px,-233px) ;
+	-webkit-transform:translate(307px,0px) ;
 	-webkit-transform-origin:50% 50%;
-	opacity:0;
-	transform:translate(-1px,-233px) ;
+	transform:translate(307px,0px) ;
 	transform-origin:50% 50%;
 }
 div._idGenAnimationEnd-1 {
-	-webkit-transform:translate(0px,0px) ;
+	-webkit-transform:rotate(180deg) ;
 	-webkit-transform-origin:50% 50%;
-	opacity:0.304;
-	transform:translate(0px,0px) ;
+	transform:rotate(180deg) ;
 	transform-origin:50% 50%;
 }
 div._idGenAnimationEnd-2 {
+	-webkit-transform:rotate(-180deg) ;
+	-webkit-transform-origin:50% 50%;
+	transform:rotate(-180deg) ;
+	transform-origin:50% 50%;
+}
+div._idGenAnimationEnd-3 {
+	-webkit-transform:rotate(90deg) ;
+	-webkit-transform-origin:50% 50%;
+	transform:rotate(90deg) ;
+	transform-origin:50% 50%;
+}
+div._idGenAnimationEnd-4 {
 	-webkit-transform:translate(0px,0px) ;
 	-webkit-transform-origin:50% 50%;
-	opacity:1;
 	transform:translate(0px,0px) ;
 	transform-origin:50% 50%;
 }

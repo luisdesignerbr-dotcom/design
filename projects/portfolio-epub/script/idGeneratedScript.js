@@ -238,20 +238,6 @@ event.target.__id_touched = true;
 event.stopPropagation();
 event.preventDefault();
 }
-function onHide(id) {
-var element=document.getElementById(id);
-if(element) {
-handleMSOStateParentOfObject(element);
-addClass(element, '_idGenStateHide');
-}
-}
-function onShow(id) {
-var element=document.getElementById(id);
-if(element) {
-handleMSOStateParentOfObject(element);
-removeClass(element, '_idGenStateHide');
-}
-}
 function handleMSOStateParentOfObject(element) {
 var prev = element;
 var parent = prev.parentNode;
